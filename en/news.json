@@ -1,0 +1,41 @@
+{
+  "tags": [
+    { "id": 1, "name": "update" },
+    { "id": 2, "name": "news" },
+    { "id": 3, "name": "features" },
+    { "id": 4, "name": "sync" },
+    { "id": 5, "name": "cloud" },
+    { "id": 6, "name": "analytics" },
+    { "id": 7, "name": "charts" },
+    { "id": 8, "name": "statistics" }
+  ],
+  "news": [
+    {
+      "id": "1",
+      "title": "New Update 2.0",
+      "date": "2024-01-15",
+      "excerpt": "We're excited to introduce the new version of CardioWise with an improved interface and new features.",
+      "content": "We're excited to introduce CardioWise 2.0! This update includes many improvements:\n\n- Redesigned interface\n- Improved performance\n- New data analysis features\n- Enhanced notification settings\n\nUpdate the app to get access to all new features.",
+      "image": "images/news-1.webp",
+      "tagIds": [1, 2, 3]
+    },
+    {
+      "id": "2",
+      "title": "New Sync Feature",
+      "date": "2024-01-10",
+      "excerpt": "You can now sync your data across multiple devices.",
+      "content": "We've added cloud sync functionality! Now all your measurements are automatically synchronized across all your devices.\n\nBenefits:\n- Access data from any device\n- Automatic backup\n- Secure cloud storage\n- Easy setup\n\nEnable sync in the app settings.",
+      "image": "images/news-2.webp",
+      "tagIds": [4, 5, 3]
+    },
+    {
+      "id": "3",
+      "title": "Enhanced Data Analysis",
+      "date": "2024-01-05",
+      "excerpt": "New charts and statistics will help you better track your health dynamics.",
+      "content": "We've completely redesigned the analytics section! Now you can:\n\n- View detailed charts for any period\n- Get personalized recommendations\n- Track trends and changes\n- Export reports for your doctor\n\nNew charts are more informative and easier to analyze.",
+      "image": "images/news-3.webp",
+      "tagIds": [6, 7, 8]
+    }
+  ]
+}
