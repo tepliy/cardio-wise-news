@@ -1,41 +1,14 @@
 {
-  "tags": [
-    { "id": 1, "name": "update" },
-    { "id": 2, "name": "news" },
-    { "id": 3, "name": "features" },
-    { "id": 4, "name": "sync" },
-    { "id": 5, "name": "cloud" },
-    { "id": 6, "name": "analytics" },
-    { "id": 7, "name": "charts" },
-    { "id": 8, "name": "statistics" }
-  ],
+  "tags": [{ "id": 1, "name": "news", "slug": "news" }],
   "news": [
     {
       "id": "1",
-      "title": "New Update 2.0",
-      "date": "2024-01-15",
-      "excerpt": "We're excited to introduce the new version of CardioWise with an improved interface and new features.",
-      "content": "We're excited to introduce CardioWise 2.0! This update includes many improvements:\n\n- Redesigned interface\n- Improved performance\n- New data analysis features\n- Enhanced notification settings\n\nUpdate the app to get access to all new features.",
+      "title": "CardioWise Launching Before New Year!",
+      "date": "2025-01-01",
+      "excerpt": "Announcing the launch of CardioWise — your personal assistant for blood pressure and heart rate monitoring. The app will be released before the end of 2024.",
+      "content": "We're excited to introduce CardioWise — a modern app for monitoring blood pressure and heart rate that will become your reliable companion in caring for your heart health. The launch is planned before the end of 2024, and we want to tell you about all the features that await you.\n\n## Recording Readings — Fast and Easy\n\nCardioWise offers three ways to add measurements: manual input, camera recognition, or loading from gallery. The app automatically evaluates results according to your individual normal ranges. You can note your general well-being and add a note using ready-made templates or your own description.\n\n## Deep Health Analysis\n\nAll your blood pressure statistics are always at hand. The app provides three data views:\n\n- **Charts** — visualization of indicator dynamics for any period\n- **Table** — detailed view of all measurements with sorting capabilities\n- **Calendar** — convenient overview by days and weeks\n\nChoose a period from several years to a single day, filter indicators by time of day, track minimum, average, and maximum values. All these tools will help you objectively assess your health and understand what affects it.\n\n## Share Data with Your Doctor and Loved Ones\n\nSave your data to PDF and easily send it to your doctor for consultation. Monitor your family's readings or give them access to yours — data updates in real time. All analysis tools are available for your loved ones' readings as well.\n\n## Additional Features\n\n- **Personal warning ranges** — set boundaries for normal values that suit you\n- **Backup** — your data is always safe\n- **Sync across devices** — access your data from any smartphone or tablet\n- **Editable note templates** — create and customize templates for quick note adding\n\n## Flexible Pricing Model\n\nCardioWise is available in three versions:\n\n- **Free version** — includes manual blood pressure and pulse recording, full results analysis, adjustable warning ranges, backup, and viewing relatives' readings\n- **Pro version** ($5.99 one-time) — adds PDF export, editable note templates, priority support, and early access to new features\n- **Subscription** ($1.99 per month) — unlocks all features: camera and photo recording, local and cloud data storage, sync across devices, and family access\n\nCardioWise is not just a blood pressure diary, it's your smart assistant in caring for your heart health. Stay tuned for news so you don't miss the app launch!",
       "image": "images/news-1.webp",
-      "tagIds": [1, 2, 3]
-    },
-    {
-      "id": "2",
-      "title": "New Sync Feature",
-      "date": "2024-01-10",
-      "excerpt": "You can now sync your data across multiple devices.",
-      "content": "We've added cloud sync functionality! Now all your measurements are automatically synchronized across all your devices.\n\nBenefits:\n- Access data from any device\n- Automatic backup\n- Secure cloud storage\n- Easy setup\n\nEnable sync in the app settings.",
-      "image": "images/news-2.webp",
-      "tagIds": [4, 5, 3]
-    },
-    {
-      "id": "3",
-      "title": "Enhanced Data Analysis",
-      "date": "2024-01-05",
-      "excerpt": "New charts and statistics will help you better track your health dynamics.",
-      "content": "We've completely redesigned the analytics section! Now you can:\n\n- View detailed charts for any period\n- Get personalized recommendations\n- Track trends and changes\n- Export reports for your doctor\n\nNew charts are more informative and easier to analyze.",
-      "image": "images/news-3.webp",
-      "tagIds": [6, 7, 8]
+      "tagIds": [1]
     }
   ]
 }
