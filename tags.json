@@ -1,0 +1,9 @@
+{
+  "ru": [
+    { "id": 1, "name": "новости", "slug": "novosti" }
+  ],
+  "en": [
+    { "id": 1, "name": "news", "slug": "news" }
+  ]
+}
+
